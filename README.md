@@ -14,7 +14,7 @@ Contributed by @Kian
 
 This project is a comprehensive trading platform that demonstrates enterprise-grade cloud architecture writen in Terraform, featuring:
 
-- **Microservices Architecture** with containerized services
+- **Containerised Architecture** with Docker
 - **Event-Driven Processing** using Apache Kafka
 - **Infrastructure as Code** with Terraform
 - **CI/CD Pipeline** with GitHub Actions and OIDC
